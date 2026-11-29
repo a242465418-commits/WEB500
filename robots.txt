@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://a242465418-commits.github.io/WEB500/sitemap.xml
